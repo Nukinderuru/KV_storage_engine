@@ -9,6 +9,10 @@ kotlin {
     jvmToolchain(21)
 }
 
+repositories {
+    mavenCentral()
+}
+
 sourceSets {
     main {
         kotlin.srcDir("src")
